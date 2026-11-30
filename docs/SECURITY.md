@@ -6,7 +6,7 @@ The project is preparing its first versioned release, 1.0.0. Until it is publish
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/rpdigitalmain/photography-portfolio-helena-duarte/security/advisories/new), when available. Do not open a public issue for an undisclosed vulnerability.
+Please report suspected vulnerabilities privately through [GitHub's private vulnerability reporting](https://github.com/rupasoftware/photography-portfolio-helena-duarte/security/advisories/new), when available. Do not open a public issue for an undisclosed vulnerability.
 
 Include as much of the following as you can:
 

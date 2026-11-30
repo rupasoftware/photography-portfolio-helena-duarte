@@ -20,5 +20,5 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image build and deployment support.
 - Cloudflare Pages deployment workflow triggered by version tags.
 
-[1.0.1]: https://github.com/rpdigitalmain/photography-portfolio-helena-duarte/releases/tag/v1.0.1
-[1.0.0]: https://github.com/rpdigitalmain/photography-portfolio-helena-duarte/releases/tag/v1.0.0
+[1.0.1]: https://github.com/rupasoftware/photography-portfolio-helena-duarte/releases/tag/v1.0.1
+[1.0.0]: https://github.com/rupasoftware/photography-portfolio-helena-duarte/releases/tag/v1.0.0
