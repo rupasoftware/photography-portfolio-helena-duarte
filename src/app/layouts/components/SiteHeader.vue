@@ -2,7 +2,7 @@
 import { onMounted, onUnmounted, ref, watch } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
 import { Menu, X } from '@lucide/vue'
-import { navLinks, siteConfig } from '@/data/siteConfig'
+import { navLinks, siteConfig } from '@/app/config/siteConfig'
 
 const open = ref(false)
 const scrolled = ref(false)

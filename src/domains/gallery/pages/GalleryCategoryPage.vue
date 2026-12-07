@@ -1,11 +1,11 @@
 <script setup>
 import { computed, watchEffect } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
-import CategoryGallery from '@/components/gallery/CategoryGallery.vue'
-import SiteHeader from '@/components/layout/SiteHeader.vue'
-import SiteFooter from '@/components/layout/SiteFooter.vue'
-import { getCategory } from '@/data/galleryData'
-import { siteConfig } from '@/data/siteConfig'
+import CategoryGallery from '@/domains/gallery/components/CategoryGallery.vue'
+import SiteHeader from '@/app/layouts/components/SiteHeader.vue'
+import SiteFooter from '@/app/layouts/components/SiteFooter.vue'
+import { getCategory } from '@/domains/gallery/data/galleryData'
+import { siteConfig } from '@/app/config/siteConfig'
 
 const route = useRoute()
 const category = computed(() => getCategory(String(route.params.category ?? '')))

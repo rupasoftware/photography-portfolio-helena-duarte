@@ -1,7 +1,7 @@
 <script setup>
-import { siteConfig } from '@/data/siteConfig'
-import ScrollReveal from '@/components/common/ScrollReveal.vue'
-import SectionHeading from '@/components/common/SectionHeading.vue'
+import { siteConfig } from '@/app/config/siteConfig'
+import ScrollReveal from '@/shared/ui/ScrollReveal.vue'
+import SectionHeading from '@/shared/ui/SectionHeading.vue'
 </script>
 
 <template>

@@ -1,8 +1,8 @@
 <script setup>
-import { siteConfig } from '@/data/siteConfig'
-import ContactForm from '@/components/contact/ContactForm.vue'
-import ScrollReveal from '@/components/common/ScrollReveal.vue'
-import SectionHeading from '@/components/common/SectionHeading.vue'
+import { siteConfig } from '@/app/config/siteConfig'
+import ContactForm from '@/domains/contact/components/ContactForm.vue'
+import ScrollReveal from '@/shared/ui/ScrollReveal.vue'
+import SectionHeading from '@/shared/ui/SectionHeading.vue'
 </script>
 
 <template>

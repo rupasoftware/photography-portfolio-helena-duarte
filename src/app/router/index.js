@@ -1,8 +1,8 @@
 import { nextTick } from 'vue'
 import { createRouter, createWebHistory } from 'vue-router'
-import HomePage from '@/pages/HomePage.vue'
-import GalleryCategoryPage from '@/pages/GalleryCategoryPage.vue'
-import NotFoundPage from '@/pages/NotFoundPage.vue'
+import HomePage from '@/domains/home/pages/HomePage.vue'
+import GalleryCategoryPage from '@/domains/gallery/pages/GalleryCategoryPage.vue'
+import NotFoundPage from '@/shared/pages/NotFoundPage.vue'
 
 const router = createRouter({
   history: createWebHistory(),

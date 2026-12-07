@@ -1,8 +1,8 @@
 <script setup>
 import { RouterLink } from 'vue-router'
 import { ArrowLeft } from '@lucide/vue'
-import { categories, getPhotoSrcSet } from '@/data/galleryData'
-import ScrollReveal from '@/components/common/ScrollReveal.vue'
+import { categories, getPhotoSrcSet } from '@/domains/gallery/data/galleryData'
+import ScrollReveal from '@/shared/ui/ScrollReveal.vue'
 
 defineProps({ category: { type: Object, required: true } })
 </script>

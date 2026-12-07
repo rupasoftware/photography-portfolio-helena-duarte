@@ -1,8 +1,8 @@
 <script setup>
 import { RouterLink } from 'vue-router'
-import { categories } from '@/data/galleryData'
-import ScrollReveal from '@/components/common/ScrollReveal.vue'
-import SectionHeading from '@/components/common/SectionHeading.vue'
+import { categories } from '@/domains/gallery/data/galleryData'
+import ScrollReveal from '@/shared/ui/ScrollReveal.vue'
+import SectionHeading from '@/shared/ui/SectionHeading.vue'
 </script>
 
 <template>

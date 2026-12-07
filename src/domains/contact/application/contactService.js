@@ -1,4 +1,4 @@
-import { projectTypes } from '@/data/siteConfig'
+import { projectTypes } from '@/app/config/siteConfig'
 
 export function validateContact(values) {
   const errors = {}

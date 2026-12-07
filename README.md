@@ -77,19 +77,19 @@ src/
 
 ```
 
-`src/data/` contains the site copy, navigation, services, and gallery entries. `src/assets/styles/` contains the design tokens and shared styles.
+`src/app/config/` holds site-wide settings and navigation. Home, gallery, and contact code live in `src/domains/`. `src/shared/styles/` contains the design tokens and shared styles.
 
 ---
 
 ## Project Configuration
 
-The site serves optimized WebP photographs from a public Cloudflare R2 bucket. When replacing or adding an image, upload it under the matching `images/` path and update `src/data/galleryData.js` or `src/data/siteConfig.js` if the paths or filenames change. The bucket base URL is configured in `src/data/imageUrls.js`.
+WebP photographs are served from `public/images/`. Keep the gallery category and responsive filenames in sync with `src/domains/gallery/data/galleryData.js` and `src/app/config/siteConfig.js`. Run `touro optimize public/images --verify --quality 83` when adding new images. Set `VITE_SITE_URL` to the public HTTPS origin at build time to generate absolute social image URLs.
 
 ---
 
 ## Contact form
 
-The form validates its fields and displays a confirmation state. Email delivery is not connected yet. Add a form endpoint in `src/services/contactService.js` before using the site to receive inquiries.
+The form validates its fields and displays a confirmation state. Email delivery is not connected yet. Add a form endpoint in `src/domains/contact/application/contactService.js` before using the site to receive inquiries.
 
 ---
 

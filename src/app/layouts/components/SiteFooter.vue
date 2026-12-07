@@ -1,7 +1,7 @@
 <script setup>
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
-import { navLinks, siteConfig } from '@/data/siteConfig'
+import { navLinks, siteConfig } from '@/app/config/siteConfig'
 
 const year = computed(() => new Date().getFullYear())
 </script>

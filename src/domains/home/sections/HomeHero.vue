@@ -1,6 +1,6 @@
 <script setup>
 import { ArrowDown } from '@lucide/vue'
-import { siteConfig } from '@/data/siteConfig'
+import { siteConfig } from '@/app/config/siteConfig'
 </script>
 
 <template>

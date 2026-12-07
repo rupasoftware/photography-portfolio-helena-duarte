@@ -1,6 +1,6 @@
 # ADR-0003: Store Optimized Images in Cloudflare R2
 
-- **Status:** Accepted
+- **Status:** Superseded
 - **Date:** 2026-11-19
 
 ## Context
@@ -9,7 +9,7 @@ The portfolio needs to serve optimized photographs without keeping image files i
 
 ## Decision
 
-Store the optimized WebP photographs in a Cloudflare R2 bucket. Keep the existing `images/` object paths and category structure so gallery records and responsive variants remain predictable. The application builds image URLs through `src/data/imageUrls.js`.
+Store the optimized WebP photographs in a Cloudflare R2 bucket. Keep the existing `images/` object paths and category structure so gallery records and responsive variants remain predictable.
 
 Do not keep source originals or duplicate WebP files in the project repository. Add or replace photographs in the R2 bucket, preserving the expected object path, and update the site data when a path or filename changes.
 

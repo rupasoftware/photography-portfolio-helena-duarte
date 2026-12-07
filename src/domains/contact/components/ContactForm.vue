@@ -1,7 +1,7 @@
 <script setup>
 import { reactive, ref } from 'vue'
-import { projectTypes } from '@/data/siteConfig'
-import { sendContact } from '@/services/contactService'
+import { projectTypes } from '@/app/config/siteConfig'
+import { sendContact } from '@/domains/contact/application/contactService'
 
 const form = reactive({ name: '', email: '', projectType: '', message: '' })
 const errors = ref({})
