@@ -19,21 +19,7 @@
 
 A responsive photography portfolio built with Vue 3 and Vite. It presents the photographer's work across portrait, wedding, editorial, and travel galleries, alongside biography, services, and contact information.
 
-## Contents
-
-- [Local Installation](#local-installation)
-- [Features](#features)
-- [Project layout](#project-layout)
-- [Project Configuration](#project-configuration)
-- [Contact form](#contact-form)
-- [Deployment](#deployment)
-- [Documentation](#documentation)
-- [Development](#development)
-- [License](#license)
-
----
-
-## Local Installation
+## Getting Started
 
 Use Node.js `^22.18.0` or `>=24.12.0`, as specified in `package.json`.
 
@@ -43,8 +29,6 @@ npm run dev
 ```
 
 Vite prints the local development URL after the server starts.
-
----
 
 ## Features
 
@@ -56,78 +40,50 @@ Vite prints the local development URL after the server starts.
 - Client-side contact form validation.
 - Vercel Web Analytics component enabled in production builds.
 
----
+## Project Structure
 
-## Project layout
+| Path | Responsibility |
+| --- | --- |
+| `src/app/` | Site configuration, layout, and routing |
+| `src/domains/` | Home, gallery, and contact features |
+| `src/shared/` | Reusable components and Sass styles |
+| `public/images/` | WebP photos organized by gallery and site content |
 
-```text
-src/
-├── assets/
-│   └── styles/
-├── components/
-│   ├── common/
-│   ├── contact/
-│   ├── gallery/
-│   ├── home/
-│   └── layout/
-├── data/
-├── pages/
-├── router/
-└── services/
+## Configuration
 
-```
-
-`src/app/config/` holds site-wide settings and navigation. Home, gallery, and contact code live in `src/domains/`. `src/shared/styles/` contains the design tokens and shared styles.
-
----
-
-## Project Configuration
+Tailwind utilities and theme directives use the CSS entry point. Shared application styles compile from `src/shared/styles/main.scss`.
 
 WebP photographs are served from `public/images/`. Keep the gallery category and responsive filenames in sync with `src/domains/gallery/data/galleryData.js` and `src/app/config/siteConfig.js`. Run `touro optimize public/images --verify --quality 83` when adding new images. Set `VITE_SITE_URL` to the public HTTPS origin at build time to generate absolute social image URLs.
 
----
-
-## Contact form
+### Contact Form
 
 The form validates its fields and displays a confirmation state. Email delivery is not connected yet. Add a form endpoint in `src/domains/contact/application/contactService.js` before using the site to receive inquiries.
 
----
+## Build and Deployment
 
-## Deployment
+```sh
+npm run build
+npm run preview
+```
 
 The project builds to `dist/` and can be hosted as a static site. Configure the host to rewrite unknown paths to `/index.html` so direct visits to `/gallery/:category` load the Vue Router application.
 
 Vercel Analytics is included for production builds. Enable Web Analytics in the Vercel project settings to collect analytics data.
 
----
-
-## Documentation
-
-- [Architecture](docs/ARCHITECTURE.md) describes the application structure, routing, data flow, styling, and image delivery.
-- [Security policy](docs/SECURITY.md) explains supported versions and how to report a vulnerability.
-
----
-
 ## Development
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server. |
-| `npm run build` | Create the production build in `dist/`. |
-| `npm run preview` | Preview the production build locally. |
-| `npm run lint` | Check JavaScript and Vue files with ESLint. |
-| `npm run lint:fix` | Apply automatic ESLint fixes. |
+```sh
+npm run lint
+npx playwright install chromium
+npm run test:e2e
+```
 
----
+Run `npm run lint:fix` to apply automatic ESLint fixes. See the [changelog](CHANGELOG.md) for release history.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+[MIT License](LICENSE).
 
 ---
 
-<p align="center">
-  <strong>Helena Duarte — Photography</strong>
-  <br />
-  <sub>Photography portfolio website · Maintained by <a href="https://github.com/rupasoftware">RUPA Software</a></sub>
-</p>
+Maintained by [RUPA Software](https://github.com/rupasoftware).
