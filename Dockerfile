@@ -1,5 +1,5 @@
 # Build stage
-FROM node:24.12.0 AS builder
+FROM node:26.15.0 AS builder
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
